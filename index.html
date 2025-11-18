@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop Bag - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Shop Bag</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Products</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Quality Bags for Everyone</h2>
+        <p>Find stylish, durable, and affordable bags.</p>
+        <button onclick="shopNow()">Shop Now</button>
+    </section>
+
+    <section class="products">
+        <h2>Our Best Sellers</h2>
+
+        <div class="product-card">
+            <img src="assets/bag1.jpg" alt="Bag 1">
+            <h3>Classic Leather Bag</h3>
+            <p>₱1,299</p>
+            <button onclick="addToCart('Classic Leather Bag')">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="assets/bag2.jpg" alt="Bag 2">
+            <h3>Travel Backpack</h3>
+            <p>₱1,899</p>
+            <button onclick="addToCart('Travel Backpack')">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="assets/bag3.jpg" alt="Bag 3">
+            <h3>Mini Shoulder Bag</h3>
+            <p>₱799</p>
+            <button onclick="addToCart('Mini Shoulder Bag')">Add to Cart</button>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Shop Bag. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
